@@ -6,9 +6,12 @@
 
 ## About
 
-A simple simmer-pot recipe for a warm vanilla-coffee room scent made only from ordinary kitchen ingredients. No skin application or flammable solvents.
+A kitchen-only room freshener made from pantry staples, with exact quantities, low-heat timing, a refresh trick, and storage guidance:
 
-> Vanilla-coffee room scent: In a saucepan combine 2 cups water, 3 tablespoons coarsely crushed coffee beans, 1 cup orange peel (from 1 orange), 2 cinnamon sticks, 1 split vanilla bean, and 2 tablespoons brown sugar. Bring to a gentle simmer over medium heat, then reduce to low. Simmer uncovered 20 minutes, stirring occasionally and adding hot water if liquid drops below 1 cup. Do not boil dry. Rest off heat 10 minutes, then strain into a heat-safe jar. Scent: warm, roasted, sweet, bright citrus. To refresh, simmer solids with 1/2 cup fresh water 10 minutes on low, or make fresh batch. Store cooled liquid covered in fridge up to 3 days; discard if cloudy. Room scent only; never apply to skin or add flammable solvents. Keep away from children and pets.
+```text
+Vanilla-Coffee Room Scent (room use only)
+Simmer 2 cups water, 2 tbsp coarsely crushed coffee beans, 1 cinnamon stick, 4 strips orange peel, 1 tbsp brown sugar, and 1/2 tsp vanilla extract in a small saucepan. Bring to a gentle simmer over low heat, then keep uncovered at the lowest simmer for 20-30 minutes, adding 1/4 cup hot water if the liquid gets low. Never let it boil dry or burn. The aroma is warm and roasty, with soft vanilla sweetness and a bright citrus finish. Refresh: add 1/2 cup hot water and warm gently for 10 minutes. Store cooled, strained liquid in a sealed jar in the refrigerator for up to 3 days; reheat gently. Room scent only: do not apply to skin, and keep away from flames and flammable solvents.
+```
 
 ## Run it
 
